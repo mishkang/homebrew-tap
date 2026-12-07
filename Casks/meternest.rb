@@ -1,6 +1,6 @@
 cask "meternest" do
-  version "0.9.3"
-  sha256 "6ef15245748c7b8d4583d0caacd68ce8797adf23a883bc4fabefb3db4f82cccd"
+  version "0.9.4"
+  sha256 "efdc943ed6cfc597542b588042d868568dc193a5a75b99f23eca88408b534608"
 
   url "https://github.com/mishkang/MeterNest/releases/download/v#{version}/MeterNest_#{version}_aarch64.dmg"
   name "MeterNest"
