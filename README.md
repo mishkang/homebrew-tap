@@ -1,6 +1,6 @@
 # MeterNest Homebrew Tap
 
-Install MeterNest on an Apple silicon Mac using Homebrew.
+Install MeterNest on Apple silicon and Intel Macs running macOS 13 or later using Homebrew.
 
 ```sh
 brew install --cask mishkang/tap/meternest
